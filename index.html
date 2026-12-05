@@ -3,96 +3,123 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="X-Sand reparerer og opgraderer 3D-printere og computere samt udvikler slicersoftware og printerfirmware.">
-    <title>X-Sand | Reparation, opgradering & software</title>
+    <meta name="theme-color" content="#090b0f">
+    <meta name="description" content="X-Sand reparerer og opgraderer 3D-printere og computere samt udvikler X-SandSlicer og firmware.">
+    <title>X-Sand | Teknologi, der virker igen</title>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <header class="site-header" id="top">
       <div class="container nav-wrap">
-        <a class="brand" href="#top" aria-label="X-Sand forsiden">
+        <a class="brand" href="index.html" aria-label="X-Sand forsiden">
           <img class="logo logo-dark" src="x-sand_dark.jpeg" alt="X-Sand">
           <img class="logo logo-light" src="x-sand_light.jpeg" alt="X-Sand">
         </a>
 
         <nav class="desktop-nav" aria-label="Primær navigation">
-          <a href="firmware.html" class="nav-link">Firmware</a>
-          <a href="software.html" class="nav-link">Software</a>
-          <a href="kontakt.html" class="nav-cta">Kontakt</a>
+          <a href="#ydelser">Ydelser</a>
+          <a href="firmware.html">Firmware</a>
+          <a href="software.html">Software</a>
+          <a href="#om-os">Om X-Sand</a>
         </nav>
 
-        <button class="theme-toggle" type="button" aria-label="Skift farvetema" title="Skift farvetema">
-          <span class="theme-icon" aria-hidden="true"></span>
-        </button>
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" aria-label="Skift farvetema">
+            <span class="theme-icon" aria-hidden="true"></span>
+          </button>
+          <a class="nav-contact" href="kontakt.html">Kontakt <span aria-hidden="true">↗</span></a>
+          <button class="menu-toggle" type="button" aria-label="Åbn menu" aria-expanded="false">
+            <span></span><span></span>
+          </button>
+        </div>
       </div>
+      <nav class="mobile-nav" aria-label="Mobilnavigation">
+        <a href="#ydelser">Ydelser</a>
+        <a href="firmware.html">Firmware</a>
+        <a href="software.html">Software</a>
+        <a href="#om-os">Om X-Sand</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
     </header>
 
     <main>
       <section class="hero">
-        <div class="hero-grid"></div>
-        <div class="container hero-inner">
+        <div class="hero-noise"></div>
+        <div class="container hero-layout">
           <div class="hero-copy">
-            <p class="eyebrow"><span></span> Reparation, opgradering & udvikling</p>
+            <p class="eyebrow"><span></span> Reparation · Opgradering · Udvikling</p>
             <h1>Teknologi,<br><strong>bragt tilbage i balance.</strong></h1>
-            <p class="hero-lead">X-Sand reparerer og opgraderer 3D-printere og computere — og udvikler software og firmware, der gør dine maskiner bedre.</p>
+            <p class="hero-lead">Vi reparerer 3D-printere og computere, optimerer hardware og udvikler software, der gør dine maskiner mere præcise og mere værdifulde.</p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#kontakt">Start dit projekt <span aria-hidden="true">↗</span></a>
-              <a class="text-link" href="#ydelser">Se vores ydelser <span aria-hidden="true">↓</span></a>
+              <a class="button button-primary" href="kontakt.html">Start en dialog <span aria-hidden="true">↗</span></a>
+              <a class="button button-quiet" href="#ydelser">Se ydelser <span aria-hidden="true">↓</span></a>
             </div>
           </div>
 
-          <div class="hero-mark" aria-hidden="true">
-            <div class="mark-ring"></div>
-            <img class="hero-logo hero-logo-dark" src="x-sand_dark.jpeg" alt="">
-            <img class="hero-logo hero-logo-light" src="x-sand_light.jpeg" alt="">
-            <span class="mark-label mark-label-top">Teknologi</span>
-            <span class="mark-label mark-label-bottom">01 / Performance</span>
+          <div class="hero-visual" aria-label="X-Sand brand">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <span class="axis axis-x"></span>
+            <span class="axis axis-y"></span>
+            <div class="hero-logo-wrap">
+              <img class="hero-logo hero-logo-dark" src="x-sand_dark.jpeg" alt="">
+              <img class="hero-logo hero-logo-light" src="x-sand_light.jpeg" alt="">
+            </div>
+            <div class="coordinate coordinate-one"><span>01</span> Reparation</div>
+            <div class="coordinate coordinate-two"><span>02</span> Præcision</div>
           </div>
         </div>
 
-        <div class="container stats" aria-label="X-Sand i tal">
-          <div><strong>2</strong><span>områder i fokus</span></div>
-          <div><strong>3D</strong><span>printerekspertise</span></div>
-          <div><strong>Open</strong><span>udvikling på GitHub</span></div>
+        <div class="container trust-strip">
+          <p><span class="status-dot"></span> Klar til nye opgaver</p>
+          <div class="trust-items">
+            <span>3D-printere</span>
+            <span>Computere</span>
+            <span>Software</span>
+            <span>Firmware</span>
+          </div>
         </div>
       </section>
 
       <section class="section services" id="ydelser">
         <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow"><span></span> Vores ydelser</p>
-            <h2>Fra fejl til flyvning.<br><em>Og tilbage igen.</em></h2>
-          </div>
+          <header class="section-heading">
+            <div>
+              <p class="eyebrow"><span></span> Hvad vi gør</p>
+              <h2>Fejl findes.<br><em>Løsninger bygges.</em></h2>
+            </div>
+            <p class="section-intro">Fra diagnose til gennemtestet resultat — enkelt, teknisk og uden unødvendige omveje.</p>
+          </header>
 
           <div class="service-grid">
             <article class="service-card">
-              <div class="card-number">01</div>
-              <div class="card-icon" aria-hidden="true">
-                <svg viewBox="0 0 48 48"><path d="M10 38h28M14 38V22h20v16M18 22V10h12v12M21 28h6"/></svg>
+              <div class="card-top"><span>01</span><b>Hardware</b></div>
+              <div class="service-symbol" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><path d="M12 52h40M18 52V32h28v20M24 32V14h16v18M29 38h6v8h-6z"/><circle cx="38" cy="18" r="3"/></svg>
               </div>
               <h3>3D-printere</h3>
-              <p>Fejlfinding, reparation, vedligeholdelse og opgradering af dine 3D-printere — fra motor til firmware.</p>
-              <a href="#kontakt" aria-label="Få hjælp til en 3D-printer">Få hjælp <span>↗</span></a>
+              <p>Fejlfinding, reparation, vedligeholdelse og opgradering — fra eksakte printproblemer til mekanisk tuning.</p>
+              <a href="kontakt.html">Få hjælp <span>↗</span></a>
             </article>
 
             <article class="service-card featured">
-              <div class="card-number">02</div>
-              <div class="card-icon" aria-hidden="true">
-                <svg viewBox="0 0 48 48"><path d="M8 12h32v24H8V12Zm5 5h22v14H13V17Zm7 21h8"/></svg>
+              <div class="card-top"><span>02</span><b>Performance</b></div>
+              <div class="service-symbol" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><rect x="8" y="14" width="48" height="32" rx="2"/><path d="M20 52h24M32 46v6M17 23h30M17 29h18"/></svg>
               </div>
               <h3>Computere</h3>
-              <p>Diagnose, service, hardwareopgraderinger og performanceoptimering til arbejds- og gamingcomputere.</p>
-              <a href="#kontakt" aria-label="Få hjælp til en computer">Få hjælp <span>↗</span></a>
+              <p>Diagnose, service, hardwareopgradering og performanceoptimering til arbejds- og gamingcomputere.</p>
+              <a href="kontakt.html">Få hjælp <span>↗</span></a>
             </article>
 
             <article class="service-card">
-              <div class="card-number">03</div>
-              <div class="card-icon" aria-hidden="true">
-                <svg viewBox="0 0 48 48"><path d="m16 12-8 12 8 12M32 12l8 12-8 12M28 8l-8 32"/></svg>
+              <div class="card-top"><span>03</span><b>Development</b></div>
+              <div class="service-symbol" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><path d="m23 18-14 14 14 14M41 18l14 14-14 14M38 10 26 54"/></svg>
               </div>
               <h3>Software & firmware</h3>
-              <p>Vi udvikler og vedligeholder X-SandSlicer samt specialtilpasset firmware til 3D-printere.</p>
-              <a href="#software" aria-label="Se X-Sands software">Se projekter <span>↗</span></a>
+              <p>X-SandSlicer, specialudvikling og firmware tilpasset din maskine og dit konkrete behov.</p>
+              <a href="software.html">Se projekter <span>↗</span></a>
             </article>
           </div>
         </div>
@@ -100,71 +127,98 @@
 
       <section class="section process" id="proces">
         <div class="container process-layout">
-          <div class="process-copy">
+          <header class="process-heading">
             <p class="eyebrow"><span></span> Sådan arbejder vi</p>
-            <h2>Ingen omveje.<br><em>Kun det der virker.</em></h2>
-            <p>Vi starter med din problemstilling, afdækker teknikken og finder den mest holdbare løsning — uanset om det er en reparation eller en opgradering.</p>
-            <a class="button button-outline" href="#kontakt">Tal med os <span aria-hidden="true">↗</span></a>
-          </div>
+            <h2>Diagnose først.<br><em>Resultat hele vejen.</em></h2>
+          </header>
 
           <ol class="process-list">
-            <li><span>01</span><div><h3>Behov og diagnose</h3><p>Vi afdækker fejlen, målet og mulighederne for opgradering.</p></div></li>
-            <li><span>02</span><div><h3>Plan og pris</h3><p>Du får en klar anbefaling, tidsramme og pris, før arbejdet går i gang.</p></div></li>
-            <li><span>03</span><div><h3>Udførelse og test</h3><p>Vi reparerer eller opgraderer og tester løsningen under realistiske forhold.</p></div></li>
-            <li><span>04</span><div><h3>Levering og support</h3><p>Du får en gennemtestet maskine og hjælp til at komme videre.</p></div></li>
+            <li>
+              <span class="process-number">01</span>
+              <div><h3>Vi finder årsagen</h3><p>Fejlen, brugen og målet for maskinen bliver afklaret før vi rører noget.</p></div>
+              <span class="process-arrow">↗</span>
+            </li>
+            <li>
+              <span class="process-number">02</span>
+              <div><h3>Du får en klar plan</h3><p>Tydelig anbefaling, tidsramme og pris — uden skjulte trin eller overraskelser.</p></div>
+              <span class="process-arrow">↗</span>
+            </li>
+            <li>
+              <span class="process-number">03</span>
+              <div><h3>Vi reparerer og optimerer</h3><p>Arbejdet udføres med de rette komponenter, indstillinger og kontrolmålinger.</p></div>
+              <span class="process-arrow">↗</span>
+            </li>
+            <li>
+              <span class="process-number">04</span>
+              <div><h3>Vi tester og leverer</h3><p>Maskinen gennemgås under realistiske forhold, så den er klar til faktisk brug.</p></div>
+              <span class="process-arrow">↗</span>
+            </li>
           </ol>
+        </div>
+      </section>
+
+      <section class="section projects" id="software">
+        <div class="container">
+          <header class="section-heading projects-heading">
+            <div>
+              <p class="eyebrow"><span></span> X-Sand udvikling</p>
+              <h2>Én platform.<br><em>Flere muligheder.</em></h2>
+            </div>
+            <a class="text-link" href="https://github.com/linusbf15" target="_blank" rel="noopener">Se alt på GitHub <span>↗</span></a>
+          </header>
+
+          <div class="project-grid">
+            <a class="project-card slicer-project" href="software.html">
+              <div class="project-meta"><span>X-SandSlicer</span><b>Software</b></div>
+              <div class="project-content">
+                <p class="project-kicker">G-code generator</p>
+                <h3>Fra digital model<br>til præcis print.</h3>
+                <div class="project-link">Udforsk projektet <span>↗</span></div>
+              </div>
+              <div class="project-orb" aria-hidden="true"><span></span></div>
+            </a>
+
+            <a class="project-card firmware-project" href="firmware.html">
+              <div class="project-meta"><span>X-Sand_CR6</span><b>Firmware</b></div>
+              <div class="project-content">
+                <p class="project-kicker">Creality CR-6</p>
+                <h3>Flere muligheder.<br>Mere kontrol.</h3>
+                <div class="project-link">Se firmware <span>↗</span></div>
+              </div>
+              <div class="project-code" aria-hidden="true">CR6<br><span>2.1</span></div>
+            </a>
+          </div>
         </div>
       </section>
 
       <section class="section about" id="om-os">
         <div class="container about-layout">
-          <div class="about-image">
-            <img src="x-sand_dark.jpeg" alt="X-Sand logo">
-            <div class="image-tag"><span></span> Bygget på præcision</div>
+          <div class="about-mark">
+            <img class="about-logo-dark" src="x-sand_dark.jpeg" alt="X-Sand logo">
+            <img class="about-logo-light" src="x-sand_light.jpeg" alt="X-Sand logo">
+            <div class="about-label"><span></span> Præcision i praksis</div>
           </div>
+
           <div class="about-copy">
             <p class="eyebrow"><span></span> Om X-Sand</p>
-            <h2>Teknisk viden.<br><em>Praktisk anvendelse.</em></h2>
-            <p>X-Sand kombinerer reparation, hardware og softwareudvikling i én løsning. Vi finder årsagen, løser problemet og skaber plads til bedre ydelse.</p>
-            <div class="values">
-              <div><strong>Præcis</strong><span>Kontrolleret arbejde fra start til slut</span></div>
-              <div><strong>Pålidelig</strong><span>Aftaler holdes, og kvaliteten følges op</span></div>
+            <h2>Teknisk viden.<br><em>Praktisk resultat.</em></h2>
+            <p>X-Sand samler reparation, hardware og software i én simpel tilgang: Find årsagen, løs den rigtigt og test den ordentligt.</p>
+            <div class="value-grid">
+              <div><strong>Præcis</strong><span>Kontrolleret fra start til slut</span></div>
+              <div><strong>Pålidelig</strong><span>Aftaler holdes og følges op</span></div>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section software" id="software">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow"><span></span> X-Sand udvikling</p>
-            <h2>Software, der<br><em>styrker maskinen.</em></h2>
-          </div>
-          <div class="project-grid">
-            <article class="project-card">
-              <div class="project-meta"><span>X-SandSlicer</span><b>G-code generator</b></div>
-              <h3>Fra model<br>til præcis print.</h3>
-              <p>Tilpas printparametre, forbered objekter og generér instruktioner til FDM- og mSLA-printere i ét workflow.</p>
-              <a href="https://github.com/linusbf15/X-Sand-Slicer" target="_blank" rel="noopener">Se projektet på GitHub <span>↗</span></a>
-            </article>
-            <article class="project-card project-card-red">
-              <div class="project-meta"><span>X-Sand_CR6</span><b>CR-6 firmware</b></div>
-              <h3>Flere muligheder.<br>Mere kontrol.</h3>
-              <p>Specialtilpasset firmware til Creality CR-6 SE og CR-6 MAX, med de nyeste udgaver samlet på én side.</p>
-              <a href="https://github.com/linusbf15/X-Sand_CR6/releases/tag/Latest" target="_blank" rel="noopener">Hent seneste udgave <span>↗</span></a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact" id="kontakt">
-        <div class="container contact-inner">
+      <section class="contact-band" id="kontakt">
+        <div class="container contact-layout">
           <div>
             <p class="eyebrow light"><span></span> Klar til opgaven</p>
-            <h2>Fortæl os om<br>dit næste projekt.</h2>
+            <h2>Har du noget,<br>der skal virke igen?</h2>
           </div>
-          <a class="contact-button" href="mailto:x-sand-hi@proton.me">
-            <span>Send en forespørgsel</span>
+          <a class="contact-circle" href="kontakt.html">
+            <span>Kontakt X-Sand</span>
             <b aria-hidden="true">↗</b>
           </a>
         </div>
@@ -172,32 +226,20 @@
     </main>
 
     <footer>
-      <div class="container footer-inner">
-        <a class="brand footer-brand" href="#top" aria-label="Til toppen">
+      <div class="container footer-layout">
+        <a class="footer-brand" href="#top" aria-label="Til toppen">
           <img class="logo logo-dark" src="x-sand_dark.jpeg" alt="X-Sand">
           <img class="logo logo-light" src="x-sand_light.jpeg" alt="X-Sand">
         </a>
+        <div class="footer-links">
+          <a href="firmware.html">Firmware</a>
+          <a href="software.html">Software</a>
+          <a href="kontakt.html">Kontakt</a>
+        </div>
         <p>© <span id="year"></span> X-Sand</p>
-        <a href="mailto:x-sand-hi@proton.me">x-sand-hi@proton.me</a>
       </div>
     </footer>
 
-    <script>
-      const root = document.documentElement;
-      const toggle = document.querySelector('.theme-toggle');
-      const savedTheme = localStorage.getItem('x-sand-theme');
-
-      if (savedTheme) {
-        root.dataset.theme = savedTheme;
-      }
-
-      toggle.addEventListener('click', () => {
-        const nextTheme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-        root.dataset.theme = nextTheme;
-        localStorage.setItem('x-sand-theme', nextTheme);
-      });
-
-      document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
+    <script src="theme.js"></script>
   </body>
 </html>
